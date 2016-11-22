@@ -2,6 +2,7 @@
 
 ![](TinderAnimation/others/sample.gif)
 
+
 [I am fresher in Android.So my coding conventions may not be perfect please forgive for mistakes.]
 1.Please copy the file in res/Animator to your repository,
 2.I have done splashscreen coding in my source code.
